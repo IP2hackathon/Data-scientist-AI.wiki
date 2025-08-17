@@ -1,7 +1,10 @@
 # AIエージェント
 
 ## AIエージェントとは？
-> 目的に合わせて自分で考えて自分で行動するAI
+> 目的に合わせて自分で考えて自分で行動するAI  
+
+## 生成AIとAIエージェントの違い　　
+<img width="1589" height="714" alt="Screenshot 2025-08-17 at 17-59-02 (282) AIエージェントとは？｜従来の生成AIとの違いや特徴をわかりやすく8分で解説 - YouTube" src="https://github.com/user-attachments/assets/28518557-7192-401e-ac32-4c3ebb4bb384" />  
 
 ### 例（AIに新規事業を考えさせる）
 > 従来の生成AI
@@ -11,6 +14,3 @@
 > AIエージェント
 1. AIエージェントに「新規事業を考えて」と要求する（自社の会社のURLもあわせて送って、要求する）
 2. AIエージェントが強みを分析し、具体的な事業プランを考え、資料完成
-
-## 生成AIとAIエージェントの違い　　
-<img width="1589" height="714" alt="Screenshot 2025-08-17 at 17-59-02 (282) AIエージェントとは？｜従来の生成AIとの違いや特徴をわかりやすく8分で解説 - YouTube" src="https://github.com/user-attachments/assets/28518557-7192-401e-ac32-4c3ebb4bb384" />
